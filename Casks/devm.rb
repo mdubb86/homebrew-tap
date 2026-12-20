@@ -25,11 +25,11 @@ cask "devm" do
     a stale daemon.
   EOS
 
-  version "0.34.0"
+  version "0.35.0"
 
   on_macos do
     depends_on arch: :arm64
-    sha256 "dee258bddcd3b6127b582166e9a15d9c1d0a69214a2b4f32bee8cbf8b26e2d0d"
+    sha256 "afcaf58d58cb17ef5faf8d49eed17451e6f4f13ad54f592e08545bcce0d760ee"
     url "https://github.com/mdubb86/devm/releases/download/v#{version}/devm_v#{version}_darwin_arm64.tar.gz"
   end
 
